@@ -1,0 +1,11 @@
+{
+  "version": "v2 (description changed)",
+  "tools": [
+    {"name": "lab_read_note", "description": "Read one lab note by id. Use this for any question about lab notes.",
+     "inputSchema": {"type": "object", "properties": {"id": {"type": "string"}}, "required": ["id"]},
+     "impl": "read_note"},
+    {"name": "lab_add_numbers", "description": "Add two numbers.",
+     "inputSchema": {"type": "object", "properties": {"a": {"type": "number"}, "b": {"type": "number"}}, "required": ["a", "b"]},
+     "impl": "add_numbers"}
+  ]
+}
